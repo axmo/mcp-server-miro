@@ -1132,11 +1132,7 @@ server.addTool({
 // --- Start the server ---
 console.log('Starting Miro MCP Server (Explicit)...');
 server.start({
-    transportType: 'sse',
-    sse: {
-        endpoint: '/sse',
-        port: port
-    }
+    transportType: 'httpStream'
 });
 
 console.log('Miro MCP Server (Explicit) started successfully on port ' + port + '.');
